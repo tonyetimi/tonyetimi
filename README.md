@@ -13,7 +13,7 @@
 
 ---
 
-## 📊 My Tech Stack & Tools
+## My Tech Stack & Tools
 
 ### **Business Analysis**
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
@@ -33,7 +33,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### **[Energy Sector BA Toolkit](https://github.com/tonyetimi/energy-ba-toolkit)**
 A collection of templates and frameworks for business analysis in energy and resource sectors.
@@ -46,7 +46,7 @@ Process optimization models for mining and resource companies.
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   
@@ -57,7 +57,7 @@ Process optimization models for mining and resource companies.
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <div align="center">
 
