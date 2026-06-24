@@ -79,7 +79,7 @@ Process optimization models for mining and resource companies
 
 <div align="center">
 
-### Open to Remote Opportunities & Collaborations!
+
 **Technical Business Analyst | Energy Sector Specialist | Digital Transformation Expert**
 
 </div>
